@@ -19,7 +19,7 @@
 
 CaseForge is a free Windows program. It reads a PCB's STEP model, finds the board, its mounting holes and connectors, and makes a **two-part snap-fit case** ready to 3D print. Every size is a parameter, every step can be rolled back, and it exports STL, 3MF and STEP. No CAD skills needed, nothing drawn from scratch.
 
-✅ **Free to use** · every feature included · no sign-up · no ads · no pop-ups · no backdoors · clean and tidy · portable or installer
+✅ **Free, every feature** · no ads, no sign-up · no pop-ups, no backdoors
 
 It works with the STEP PCB models EasyEDA exports, and those of KiCad, Altium, Allegro / OrCAD, PADS, EAGLE and others.
 
