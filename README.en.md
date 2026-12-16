@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://caseforge.cn/en/"><img src="https://caseforge.cn/apple-touch-icon.png" width="96" alt="CaseForge"></a>
+  <a href="https://caseforge.cn/en/"><img src="images/icon.png" width="96" alt="CaseForge"></a>
 </p>
 
 <h1 align="center">CaseForge</h1>
@@ -21,7 +21,7 @@ CaseForge is a free Windows program. It reads a PCB's STEP model, finds the boar
 
 It works with the STEP PCB models EasyEDA exports, and those of KiCad, Altium, Allegro / OrCAD, PADS, EAGLE and others.
 
-![CaseForge main window](https://caseforge.cn/images/screens/main-1200.webp)
+![CaseForge main window](images/main-1200.webp)
 
 ## Download
 
@@ -54,7 +54,7 @@ Requires Windows 10 / 11, 64-bit.
 
 | Openings | Exploded view | Interference check |
 |---|---|---|
-| ![Openings](https://caseforge.cn/images/screens/cutouts-800.webp) | ![Exploded view](https://caseforge.cn/images/screens/explode-800.webp) | ![Interference check](https://caseforge.cn/images/screens/check-800.webp) |
+| ![Openings](images/cutouts-800.webp) | ![Exploded view](images/explode-800.webp) | ![Interference check](images/check-800.webp) |
 
 ## Documentation
 

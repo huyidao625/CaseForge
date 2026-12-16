@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://caseforge.cn"><img src="https://caseforge.cn/apple-touch-icon.png" width="96" alt="壳匠 CaseForge"></a>
+  <a href="https://caseforge.cn"><img src="images/icon.png" width="96" alt="壳匠 CaseForge"></a>
 </p>
 
 <h1 align="center">壳匠 CaseForge</h1>
@@ -21,7 +21,7 @@
 
 支持嘉立创 EDA 导出的 STEP 格式 PCB，KiCad、Altium、Allegro / OrCAD、PADS、EAGLE 等导出的也可以。
 
-![壳匠主界面](https://caseforge.cn/images/screens/main-1200.webp)
+![壳匠主界面](images/main-1200.webp)
 
 ## 下载
 
@@ -54,7 +54,7 @@
 
 | 接口开孔 | 爆炸图 | 干涉检查 |
 |---|---|---|
-| ![接口开孔](https://caseforge.cn/images/screens/cutouts-800.webp) | ![爆炸图](https://caseforge.cn/images/screens/explode-800.webp) | ![干涉检查](https://caseforge.cn/images/screens/check-800.webp) |
+| ![接口开孔](images/cutouts-800.webp) | ![爆炸图](images/explode-800.webp) | ![干涉检查](images/check-800.webp) |
 
 ## 文档
 
