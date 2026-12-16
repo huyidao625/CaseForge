@@ -19,6 +19,8 @@
 
 壳匠是一个免费的 Windows 软件：从 PCB 的 STEP 模型自动识别板子、安装孔和接口，生成可以直接 3D 打印的**两件式卡扣外壳**。参数可调，步骤可回滚，导出 STL、3MF、STEP。不用会 CAD，也不用从零画壳子。
 
+✅ **免费使用** · 所有功能都能用 · 不用注册 · 没有广告 · 没有弹窗 · 没有后门 · 干净又卫生 · 绿色版和安装包都有
+
 支持嘉立创 EDA 导出的 STEP 格式 PCB，KiCad、Altium、Allegro / OrCAD、PADS、EAGLE 等导出的也可以。
 
 ![壳匠主界面](images/main-1200.webp)
